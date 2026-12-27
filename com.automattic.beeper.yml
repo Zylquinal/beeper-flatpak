@@ -84,9 +84,9 @@ modules:
       - type: extra-data
         filename: beeper.AppImage
         only-arches: [x86_64]
-        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.340-x86_64.AppImage
-        sha256: cb2d7e1a69f30d902bd3ca9c9f9020ead48e459bcc20ef8b0cbb0460b82b0dee
-        size: 263938833
+        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.462-x86_64.AppImage
+        sha256: 74112295a9ab83a956efc5613cc52e9431a5dd11ac3ad229f7fc26732ae1e12e
+        size: 182020475
         x-checker-data:
           type: rotating-url
           url: https://api.beeper.com/desktop/download/linux/x64/stable/com.automattic.beeper.desktop
@@ -96,9 +96,9 @@ modules:
       - type: extra-data
         filename: beeper.AppImage
         only-arches: [aarch64]
-        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.340-arm64.AppImage
-        sha256: d7644ce078572140dfb88f65d87e8792a7e9b44600a38a60bc6a7d5f50d67254
-        size: 265979825
+        url: https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.462-arm64.AppImage
+        sha256: 58cc23fa53b31deef8307df2e656d0b514a084e6c93db9cb0bac0c0839a4c5fa
+        size: 173474461
         x-checker-data:
           type: rotating-url
           url: https://api.beeper.com/desktop/download/linux/arm64/stable/com.automattic.beeper.desktop
